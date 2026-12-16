@@ -2,6 +2,10 @@
 
 Aplikasi podcast native untuk Android, ditulis dengan Kotlin dan Jetpack Compose (Material 3). Feed [Redaksi Membaca](https://radio.ibuku.web.id) sudah terpasang bawaan, dan podcast lain bisa ditambahkan lewat pencarian Apple Podcasts atau alamat RSS sendiri.
 
+## Screenshot
+
+<img src="https://radio.ibuku.web.id/screenshots/radio-1-home.jpg" alt="Beranda Radio iBuku dengan podcast unggulan Redaksi Membaca" width="260"> <img src="https://radio.ibuku.web.id/screenshots/radio-2-explore.jpg" alt="Jelajahi dan langganan podcast di Radio iBuku" width="260"> <img src="https://radio.ibuku.web.id/screenshots/radio-3-library.jpg" alt="Perpustakaan langganan, playlist, dan unduhan Radio iBuku" width="260"> <img src="https://radio.ibuku.web.id/screenshots/radio-4-settings.jpg" alt="Pengaturan tema, warna aksen, dan bahasa Radio iBuku" width="260">
+
 ## Unduh
 
 APK resmi ada di halaman [Releases](https://github.com/nadliw45/radio-ibuku/releases). Unduh versi terbaru, buka file-nya di HP Android, lalu izinkan install dari sumber tersebut bila diminta.
