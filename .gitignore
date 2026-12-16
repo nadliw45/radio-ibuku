@@ -1,0 +1,26 @@
+# Gradle dan Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.idea/
+*.iml
+
+# APK dan artefak rilis, dibagikan lewat GitHub Releases
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# Kunci penandatanganan, jangan pernah masuk repo
+*.keystore
+*.jks
+keystore-credentials.txt
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
